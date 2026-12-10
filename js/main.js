@@ -135,20 +135,10 @@
       sync();
     });
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      // Respect required fields + the consent checkbox before showing success.
-      if (typeof form.reportValidity === 'function' && !form.reportValidity()) {
-        return;
-      }
-
-      var successWrap = document.querySelector('.form_success_wrap');
-      if (successWrap) {
-        form.hidden = true;
-        successWrap.hidden = false;
-      }
-    });
+    // Submission is handled by Webflow's native form handler (`.w-form` + the
+    // `form_success_wrap` / `form_error_wrap` siblings). The old front-end mock
+    // (preventDefault + reveal success) showed "sent" before anything was sent,
+    // so it is gone; in the static preview the form posts to the same page.
   }
 
   /* ========================================================================

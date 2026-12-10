@@ -291,6 +291,7 @@
 
     var pool = events.concat([curated]);       // curated photo shows first, then cycles
     var top = base.cloneNode(false);
+    top.removeAttribute('srcset');
     top.removeAttribute('data-jym-events-image');
     top.removeAttribute('data-jym-live');
     top.removeAttribute('data-jym-photos-only');
@@ -313,6 +314,7 @@
       busy = true;
       var probe = new Image();
       probe.onload = function () {
+        target.removeAttribute('srcset');
         target.src = url;
         var swap = function () {
           topShown = !topShown;

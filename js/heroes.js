@@ -704,6 +704,9 @@
          ("Andrea & Eleonora") are counted for each of the named teachers. */
       /* One request for the next four weeks feeds both the teacher list and
          the teacher agenda. loadRoster(true) returns the classes themselves. */
+      /* Left out of the teacher list on request (their classes still show in
+         the schedule, as on Eversports). Lowercase, as norm() returns it. */
+      var ROSTER_HIDDEN = ['hendrik schlootz'];
       var roster = null;
       var rosterItems = null;
       function loadRoster(raw) {
@@ -719,6 +722,7 @@
           items.forEach(function (x) {
             if (!x.teacher || x.teacher.indexOf('&') !== -1) return;
             var key = norm(x.teacher);
+            if (ROSTER_HIDDEN.indexOf(key) !== -1) return;
             var t = byKey[key] || (byKey[key] = { name: x.teacher, count: 0, names: {} });
             t.count += 1;
             t.names[x.teacher] = (t.names[x.teacher] || 0) + 1;

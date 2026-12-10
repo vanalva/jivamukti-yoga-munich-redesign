@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive" data-flowriter-staging>
   <title>Events & Workshops | Jivamukti Yoga München</title>
   <meta content="Workshops, Events und Gastlehrer:innen bei Jivamukti Yoga München." name="description">
   <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -22,9 +23,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <link href="css/variables.css?v=5bb07b17" rel="stylesheet" type="text/css">
+  <link href="css/variables.css?v=85246094" rel="stylesheet" type="text/css">
   <link href="css/framework.css?v=c3ccd0de" rel="stylesheet" type="text/css">
-  <link href="css/project.css?v=b6661c5f" rel="stylesheet" type="text/css">
+  <link href="css/project.css?v=017b3216" rel="stylesheet" type="text/css">
   <!-- S1 wave-3 staging: merge into project.css and drop this link. -->
 <script src="js/motion.js?v=d8884c85"></script>
   <link href="assets/icons/favicon-brand.svg" rel="icon" type="image/svg+xml">
@@ -334,6 +335,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // Banner: hide on scroll down, show when near top or hovering top zone
   var lastScrollY = 0;
   var scrollThreshold = 80;
   var hoverZoneHeight = 60;
@@ -386,7 +388,7 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
           <div class="doors_row">
             <div class="door_card">
-              <img src="assets/images/events/sunday-sessions-photo.webp" alt="" loading="eager" class="door_img" data-jym-events-image="sessions" data-jym-photos-only>
+              <img src="assets/images/events/jedes-wochenende.webp" alt="" loading="eager" class="door_img is-focus-upper">
               <div class="door_scrim"></div>
               <span class="door_num">01</span>
               <div class="door_body">
@@ -399,27 +401,27 @@ document.addEventListener("DOMContentLoaded", function () {
               </div>
             </div>
             <div class="door_card">
-              <img src="assets/images/events/breathwork-kirsten-neulinger.webp" alt="" loading="eager" class="door_img is-focus-top" data-jym-events-image="workshops" data-jym-photos-only>
+              <img src="assets/images/events/workshops.webp" alt="" loading="eager" class="door_img">
               <div class="door_scrim"></div>
               <span class="door_num">02</span>
               <div class="door_body">
                 <h2 class="door_title u-text-style-h3">Workshops</h2>
                 <p class="door_text u-text-style-main">Unsere Workshops bieten mehr Zeit sich zu widmen und tiefer in die Praxis einzusteigen.</p>
                 <ul class="door_list" data-jym-events-list="workshops">
-                  <li><a href="https://www.eversports.de/org/activity/2503aeae-c468-421a-8f39-8a7bb2ffe6ee" target="_blank" rel="noopener" class="door_link">Breathwork Workshop <span class="door_link_note">14.11.</span></a></li>
+                  <li><a href="https://www.eversports.de/org/activity/35f40117-5b0c-4803-b229-92909ab4ce47" target="_blank" rel="noopener" class="door_link">Breathwork Workshop <span class="door_link_note">30.01.</span></a></li>
                   <li><a href="https://www.eversports.de/org/activity/0ec21b6f-0238-419e-82b8-6d4c382ec022" target="_blank" rel="noopener" class="door_link">Harmonium Workshop <span class="door_link_note">12.12.2026</span></a></li>
                 </ul>
               </div>
             </div>
             <div class="door_card">
-              <img src="assets/images/munich/fc-india-1-218-980x768.jpg" alt="" loading="eager" class="door_img" data-jym-events-image="training" data-jym-photos-only>
+              <img src="assets/images/munich/fc-india-1-218-980x768.jpg" alt="" loading="eager" class="door_img">
               <div class="door_scrim"></div>
               <span class="door_num">03</span>
               <div class="door_body">
                 <h2 class="door_title u-text-style-h3">Ausbildung &amp; Retreats</h2>
                 <p class="door_text u-text-style-main">Das offizielle 75HR Teacher Training und Retreats im Umland, in Griechenland und weltweit.</p>
                 <ul class="door_list" data-jym-events-list="training">
-                  <li><a href="75hr-training.html" class="door_link">75HR Teacher Training <span class="door_link_note">23.10.–15.11.</span></a></li>
+                  <li><a href="75hr-training.html" class="door_link">75HR Teacher Training <span class="door_link_note">15.–24.10.2027</span></a></li>
                   <li data-jym-keep><a href="retreats.html" class="door_link">Retreats <span class="door_link_note"><svg viewBox="0 0 66 70" fill="none" aria-hidden="true" class="u-svg arrow_icon"><path d="M17 2L50 34.9999L17 68" class="u-path"></path></svg></span></a></li>
                 </ul>
               </div>
@@ -451,25 +453,27 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
           <div class="feature_cards_grid">
 
-            <!-- EVENT CARD (duplicate to add an event) -->
+            <!-- EVENT CARD -->
             <div class="feature_card_wrap">
               <div class="feature_card_image_wrap">
-                <a href="event/sunday-sessions.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/sunday-sessions.png" alt="Sunday Sessions" loading="lazy"></a>
+                <a href="event/meditation.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/meditation.webp" alt="Meditation" loading="lazy"></a>
               </div>
               <div class="feature_card_divider"></div>
               <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
-                <h4><a href="event/sunday-sessions.html" class="w-inline-block">Sunday Sessions</a></h4>
+                <h4><a href="event/meditation.html" class="w-inline-block">Meditation</a></h4>
               </div>
               <div class="feature_card_content">
                 <div class="u-text">
-                  <p class="event_meta"><strong>Jeden Sonntag</strong> · 19:00–21:00 Uhr · Lehel</p>
-                  <p>XL Sessions zum bewussten Wochenausklang – mit wechselndem Line-up (Yin Yang, Deep Dive, Yoga &amp; Yoga Nidra, Restore &amp; Renew). 5&euro; Zuzahlung für Clubmitglieder.</p>
+                  <p class="event_meta"><strong>Jede Woche - Montag bis Freitag</strong> · 10:30 - 10:55 Uhr Glockenbach</p>
+                  <p>Im Alltag kommen Ruhe und bewusste Pausen oft zu kurz. Gerade wenn es stressig wird ist Meditation oft das Erste, was wegfällt obwohl wir sie dann besonders wichtig ist.</p>
+                  <p>Meditation hilft uns den Geist zu beruhigen die Konzentration zu stärken und mit mehr Klarheit durch den Tag zu gehen.</p>
+                  <p>Für alle Level. Keine Anmeldung notwendig - Auf Spendenbasis.</p>
                 </div>
               </div>
               <div class="feature_card_cta">
                 <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
                   <div class="clickable_wrap u-cover-absolute">
-                    <a href="https://www.eversports.de/s/jivamukti-yoga-muenchen-im-lehel" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                    <a href="#" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
                   </div>
                   <div class="button_main_element">
                     <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
@@ -481,7 +485,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <!-- EVENT CARD -->
             <div class="feature_card_wrap">
               <div class="feature_card_image_wrap">
-                <a href="event/saturday-sessions.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/saturday-sessions.png" alt="Saturday Sessions" loading="lazy"></a>
+                <a href="event/saturday-sessions.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/saturday-sessions-2.webp" alt="Saturday Sessions" loading="lazy"></a>
               </div>
               <div class="feature_card_divider"></div>
               <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
@@ -508,22 +512,22 @@ document.addEventListener("DOMContentLoaded", function () {
             <!-- EVENT CARD -->
             <div class="feature_card_wrap">
               <div class="feature_card_image_wrap">
-                <a href="event/breathwork-reihe-2026.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/breathwork.jpg" alt="Breathwork Reihe 2026 mit Kirsten Neulinger" loading="lazy"></a>
+                <a href="event/sunday-sessions.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/sunday-sessions-2.webp" alt="Sunday Sessions" loading="lazy"></a>
               </div>
               <div class="feature_card_divider"></div>
               <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
-                <h4><a href="event/breathwork-reihe-2026.html" class="w-inline-block">Breathwork Reihe 2026</a></h4>
+                <h4><a href="event/sunday-sessions.html" class="w-inline-block">Sunday Sessions</a></h4>
               </div>
               <div class="feature_card_content">
                 <div class="u-text">
-                  <p class="event_meta"><strong>13.06 · 10.10 · 14.11</strong> · Lehel · 14:00–16:30 Uhr</p>
-                  <p>Mit Kirsten Neulinger – Atemräume für echte Begegnungen. Eine dreiteilige Workshop-Reihe, die einlädt innezuhalten und den Atem als Orientierung zu nutzen.</p>
+                  <p class="event_meta"><strong>Jeden Sonntag</strong> · 19:00–21:00 Uhr · Lehel</p>
+                  <p>XL Sessions zum bewussten Wochenausklang – mit wechselndem Line-up (Yin Yang, Deep Dive, Yoga &amp; Yoga Nidra, Restore &amp; Renew). 5&euro; Zuzahlung für Clubmitglieder.</p>
                 </div>
               </div>
               <div class="feature_card_cta">
                 <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
                   <div class="clickable_wrap u-cover-absolute">
-                    <a href="https://www.eversports.de/org/activity/d1200cf6-a069-4bae-86f4-8fea08afbeb5" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                    <a href="https://www.eversports.de/s/jivamukti-yoga-muenchen-im-lehel" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
                   </div>
                   <div class="button_main_element">
                     <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
@@ -535,7 +539,65 @@ document.addEventListener("DOMContentLoaded", function () {
             <!-- EVENT CARD -->
             <div class="feature_card_wrap">
               <div class="feature_card_image_wrap">
-                <a href="event/foundations-harmonium-workshop.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/harmonium.jpeg" alt="Foundations Harmonium Workshop mit Felicia Walker" loading="lazy"></a>
+                <a href="event/yoga-philosophie-mit-andrea-und-eleonora.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/yoga-philosophie-mit-andrea-und-eleonora.webp" alt="Yoga Philosophie mit Andrea und Eleonora" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/yoga-philosophie-mit-andrea-und-eleonora.html" class="w-inline-block">Yoga Philosophie mit Andrea und Eleonora</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>Donnerstag 3 Dezember &amp; 12 Dezember</strong> · 16:00 - 16:45 Uhr Glockenbach</p>
+                  <p>Ein Kurs zu den Grundlagen der Yoga-Philosophie und den zeitlosen Weisheiten des Yogasutra von Patañjali.</p>
+                  <p>Für alle Interessierten, keine Vorkenntnisse erforderlich.</p>
+                  <p>Auf Spendenbasis.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/07dd7f20-fe39-4bef-8b44-65cb07eed770" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/pre-xmas-special-open-restore-connect.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/pre-xmas-special-open-restore-connect.webp" alt="Pre Xmas Special: Open, Restore &amp; Connect" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/pre-xmas-special-open-restore-connect.html" class="w-inline-block">Pre Xmas Special: Open, Restore &amp; Connect</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>03.12</strong> · Lehel 18:30 - 20:30 Uhr</p>
+                  <p>PRE X-MAS SPECIAL: OPEN, RESTORE &amp; CONNECT</p>
+                  <p>3.12.26 18:30h - 20:30h <br>Wir laden ein zu einem Vorweihnachtsspeziale mit Plätzchen und Tee! </p>
+                  <p>Wir starten in den Abend mit einer wärmenden Jivamukti Open Klasse und lassen das ganze restorative und gemütlich ausklingelingelingen..</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/7b4c2a81-719a-45c2-b50c-7e59a6fe5cb6" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/foundations-harmonium-workshop.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/harmonium.jpeg" alt="Foundations Harmonium Workshop" loading="lazy"></a>
               </div>
               <div class="feature_card_divider"></div>
               <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
@@ -562,7 +624,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <!-- EVENT CARD -->
             <div class="feature_card_wrap">
               <div class="feature_card_image_wrap">
-                <a href="event/advanced-harmonium-kurs.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/harmonium.jpeg" alt="Advanced Harmonium Kurs mit Felicia Walker" loading="lazy"></a>
+                <a href="event/advanced-harmonium-kurs.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/harmonium.jpeg" alt="Advanced Harmonium Kurs" loading="lazy"></a>
               </div>
               <div class="feature_card_divider"></div>
               <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
@@ -581,6 +643,439 @@ document.addEventListener("DOMContentLoaded", function () {
                   </div>
                   <div class="button_main_element">
                     <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/jivamukti-yoga-munchen-community-prasentieren-gunda---einen-dokumentarfilm-von-victor-kossakovsky.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/jivamukti-yoga-munchen-community.webp" alt="Jivamukti Yoga München &amp; Community präsentieren GUNDA – einen Dokumentarfilm von Victor Kossakovsky" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/jivamukti-yoga-munchen-community-prasentieren-gunda---einen-dokumentarfilm-von-victor-kossakovsky.html" class="w-inline-block">Jivamukti Yoga München &amp; Community präsentieren GUNDA – einen Dokumentarfilm von Victor Kossakovsky</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>13 Dezember</strong> · Im Rio Filmpalast 16:30 - 20:00 Uhr</p>
+                  <p><strong>Filmabend: GUNDA | 13. Dezember | Rio Filmpalast</strong></p>
+                  <p>🎬 Film &amp; Gespräch mit Regisseur Victor Kossakovsky<br>🎶 Kirtan mit Petros &amp; Friends<br>🌱 Veganer Empfang</p>
+                  <p>Der Erlös geht an eine Tierschutzorganisation.</p>
+                  <p>Wir freuen uns auf euch!</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/df1496aa-7996-4fdc-913e-09ce315ce3ad" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/recharge-restore-workshop-mit-franzi-truckenmuller.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/recharge-restore-workshop-mit-franzi.webp" alt="Recharge &amp; Restore Workshop mit Franzi Trückenmüller" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/recharge-restore-workshop-mit-franzi-truckenmuller.html" class="w-inline-block">Recharge &amp; Restore Workshop mit Franzi Trückenmüller</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>Samstag 19 Dezember</strong> · 14:00 - 16:00 Uhr</p>
+                  <p>In diesem Workshop lösen wir Verspannungen und mobilisieren den Körper mit Massagebällen, aktivierenden und entspannenden Flows, Atemübungen und Yin-Haltungen.</p>
+                  <p>Für alle geeignet, unabhängig von Yoga-Erfahrung.</p>
+                  <p>Massagebälle werden gestellt und können im Anschluss erworben werden.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/9c60d512-7963-4986-a2f6-08236458695f" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/bhakti-heart---the-power-of-love.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/bhakti-heart-the-power-of-love.webp" alt="Bhakti Heart – The Power of Love" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/bhakti-heart---the-power-of-love.html" class="w-inline-block">Bhakti Heart – The Power of Love</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>Sonntag 20 Dezember</strong> · Glockenbach 14:00 - 16:30 Uhr</p>
+                  <p><strong>Workshop mit Gabriela Bozic &amp; Ranja Weis in München</strong></p>
+                  <p>Eine herzöffnende Yogapraxis mit fließenden Asanas, Yin Yoga, Pranayama, Mantra, Meditation und Yoga Nidra – eine Auszeit vom vorweihnachtlichen Trubel.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/c8ed634c-c166-4f02-9af8-f47dbdf9a639" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/yin-yang-klang-mit-valerie-stefanie.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/yin-yang-klang-mit-valerie-stefanie.webp" alt="Yin Yang Klang mit Valerie &amp; Stefanie" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/yin-yang-klang-mit-valerie-stefanie.html" class="w-inline-block">Yin Yang Klang mit Valerie &amp; Stefanie</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>1x Monat - die nächsten Termine 20.12 24.1 21.2. 28.3. 18.4. 23.5.</strong> · Sonntag 17:00 - 18:30 Glockenbach</p>
+                  <p><strong>Yin Yang Klang Special</strong></p>
+                  <p>Valerie &amp; Stefanie verbinden Sonnengrüße, Yin Yoga und Live-Gesang zu einer besonderen Praxis aus Bewegung, Stille und Klang.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/5bda4f67-fa80-41a3-9442-475dfb1665fc" target="_blank" rel="noopener" aria-label="Mehr erfahren" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Mehr erfahren</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/weihnachten-auf-den-kopf-gestellt-the-holiday-inversions-workshop-mit-moana-sax.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/weihnachten-auf-den-kopf-gestellt-the.webp" alt="Weihnachten auf den Kopf gestellt „The Holiday“ Inversions-Workshop mit Moana Sax" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/weihnachten-auf-den-kopf-gestellt-the-holiday-inversions-workshop-mit-moana-sax.html" class="w-inline-block">Weihnachten auf den Kopf gestellt „The Holiday“ Inversions-Workshop mit Moana Sax</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>25.12.2026</strong> · 16:00 - 18:00 Uhr</p>
+                  <p>Am 25. Dezember, wenn alle satt, überreizt und ein bisschen familienmüde sind, stellen wir alles auf den Kopf, wortwörtlich: ein spielerischer Perspektivwechsel durch Umkehrhaltungen, irgendwo zwischen Schneeidylle und kalifornischer Sonne, die sich anfühlen wie ein süßes Spontantreffen. Soundtrack: Hans Zimmer. Alle Level willkommen.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/a03c9ec6-09bf-4efe-a5eb-276458af3f60" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/jivamukti-open-xl-mit-felicia-walker.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/jivamukti-open-xl-mit-felicia-walker.webp" alt="Jivamukti Open XL mit Felicia Walker" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/jivamukti-open-xl-mit-felicia-walker.html" class="w-inline-block">Jivamukti Open XL mit Felicia Walker</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>27.12</strong> · 14:00 - 16:00 Uhr Glockenbach</p>
+                  <p>Felicia Walker ist zu Besuch und lädt euch zu einer 2-stündigen Jivamukti Open XL Klasse ein – freut euch auf eine besondere gemeinsame Praxis!</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/2fd2e52d-695c-4d73-8c7b-d1311839c719" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/team-klasse-spenden-fur-home-for-all.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/team-klasse-spenden-fur-home-for-all.webp" alt="TEAM KLASSE // SPENDEN FÜR HOME FOR ALL" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/team-klasse-spenden-fur-home-for-all.html" class="w-inline-block">TEAM KLASSE // SPENDEN FÜR HOME FOR ALL</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>29.12</strong> · Glockenbach 18:30 - 20:30 Uhr</p>
+                  <p>100% Einnahmen werden an Home for All gespendet: https://www.homeforall.eu/</p>
+                  <p>Spenden vor Ort bitte Bar mitbringen ❤️</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/a10ccd9a-d8cd-4004-8ec8-979b3d3d55f4" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/silvester-special-chakra-tuning-xl-mit-yvi-deim.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/silvester-special-chakra-tuning-xl-mit.webp" alt="Silvester Special // Chakra Tuning XL mit Yvi Deim" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/silvester-special-chakra-tuning-xl-mit-yvi-deim.html" class="w-inline-block">Silvester Special // Chakra Tuning XL mit Yvi Deim</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>31.12</strong> · Glockenbach 10:00 - 12:00 Uhr</p>
+                  <p>Chakra Tuning – eine ausgleichende Praxis durch die sieben Chakren mit Asana, Pranayama und Meditation – um Altes achtsam loszulassen, neue Kraft zu schöpfen und mit Leichtigkeit und Freude ins neue Jahr zu starten.</p>
+                  <p>Bitte beachte: Diese Klasse kostet <strong>5€ extra für Clubmitglieder </strong>(= Wellpass, USC, Wellhub, Classpass). Bezahlung vor Ort nur mit Karte!</p>
+                  <p>Alle die bei uns ein Kartenpaket, eine Monats- oder Jahreskarte haben, buchen sich einfach ganz regulär ein und müssen keine Zuzahlung leisten.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/5949750e-f45a-454f-8d7a-7899f7a52f0e" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/neujahrs-special-108-sonnengrusse-mit-franzi-truckenmuller.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/neujahrs-special-108-sonnengrusse-mit.webp" alt="Neujahrs Special 108 Sonnengrüße mit Franzi. Truckenmüller" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/neujahrs-special-108-sonnengrusse-mit-franzi-truckenmuller.html" class="w-inline-block">Neujahrs Special 108 Sonnengrüße mit Franzi. Truckenmüller</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>01.01</strong> · 10:00 - 11:48 Uhr Glockenbach</p>
+                  <p>Ohne die Sonne gibt es keine Möglichkeit des Lebens auf der Erde.</p>
+                  <p>Indem wir surya namaskar (den Sonnengruß) als ein Ritual durchführen, stellen wir uns auf die natürlichen Wiederholungen des Kosmos ein und widmen unsere Praxis einem höheren Prinzip.Beginne das Jahr 2027 mit diesem besonderen Ritual und setze damit deine Intention für die nächsten 12 Monate.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/a0f61f37-313e-4cd9-ba21-56be24efcc22" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/new-year-new-beginnings---mindfulness-movement-journaling-workshop-with-tana.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/new-year-new-beginnings-mindfulness.webp" alt="New Year, new Beginnings - Mindfulness, Movement, Journaling Workshop with Tana" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/new-year-new-beginnings---mindfulness-movement-journaling-workshop-with-tana.html" class="w-inline-block">New Year, new Beginnings - Mindfulness, Movement, Journaling Workshop with Tana</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>03.1</strong> · 14:00 - 16:30 Uhr Glockenbach</p>
+                  <p>An afternoon just for you, your goals, wishes and thoughts. After a three-year break, the New Year, New Beginnings workshop is back! In good company, we take time to look back on the past year and to shape how we meet the new one.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/4fda481e-a4e3-4b83-8ed3-592d1e6ab268" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/sappralott-satsang-mit-moana-jana.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/sappralott-satsang-mit-moana-jana.webp" alt="Sappralott Satsang mit Moana &amp; Jana" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/sappralott-satsang-mit-moana-jana.html" class="w-inline-block">Sappralott Satsang mit Moana &amp; Jana</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>Jeden ersten Sonntag (ab Januar)</strong> · 14:30 - 16 Uhr im Lehel</p>
+                  <p><strong>Sappralott Satsang</strong><br>Staunen x Yogische Philosophie</p>
+                  <p>Neu im Lehel! Jeden ersten Sonntag im Monat von 14:30–16:00 Uhr.</p>
+                  <p>„Sappralott“ – bayrisch für Staunen und Begeisterung. Denn Philosophie beginnt mit Neugier und der Freude am Fragen.</p>
+                  <p>Einmal im Monat kommen wir zusammen, tauschen Gedanken aus, erforschen yogische Philosophie, singen Mantren und widmen uns dem <strong>Jivamukti Fokus des Monats</strong>.</p>
+                  <p>In bester Gesellschaft. Mit offenen Fragen und offenem Herzen.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="#" aria-label="coming soon!" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">coming soon!</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/detox-sweat-lodge-workshop-mit-petros-haffenrichter.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/detox-sweat-lodge-workshop-mit-petros.webp" alt="Detox Sweat Lodge Workshop mit Petros Haffenrichter" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/detox-sweat-lodge-workshop-mit-petros-haffenrichter.html" class="w-inline-block">Detox Sweat Lodge Workshop mit Petros Haffenrichter</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>06.01</strong> · 10:00 - 13:00 Uhr Glockenbach</p>
+                  <p>Ohne lange Vorrede: ab und zu müssen wir mal in dei Teifenreinigung gehen. Physisch und mental. Petro’s führt wie immer durch seine einzigartigen Sequenzen und Themen um den inneren Spiegel wieder auf Hochglanz zu polieren.</p>
+                  <p>Kommt schwitzen und reinigt Euch von dem, was nicht mit ins neue Jahr genommen werden soll.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/d1761f6e-d0b8-4b3b-a57f-fddf4989396b" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/gurtshop-mit-petros.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/gurtshop-mit-petros.webp" alt="Gurtshop mit Petros" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/gurtshop-mit-petros.html" class="w-inline-block">Gurtshop mit Petros</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>09.01</strong> · 14:00 - 16:30 Uhr Glockenbach</p>
+                  <p>Ein Yogagurt ist weit mehr als nur eine praktische „Armverlängerung“. Er ist ein vielseitiger Begleiter, der deine Yogapraxis auf überraschende Weise bereichern kann – ganz unabhängig davon, wie beweglich du bist oder wie lange du schon praktizierst.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/21c2efc3-e749-4d9a-94ee-0eb1658b10df" target="_blank" rel="noopener" aria-label="book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/breathwork-mit-kirsten-termine-2027.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/breathwork-mit-kirsten-termine-2027.webp" alt="Breathwork mit Kirsten Neulinger Termine 2027" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/breathwork-mit-kirsten-termine-2027.html" class="w-inline-block">Breathwork mit Kirsten Neulinger Termine 2027</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>30.1 07.03 23.10 7.11</strong> · Glockenbach 14:00 - 16:30 Uhr</p>
+                  <p>Vier Workshops. Vier Themen. </p>
+                  <p>In dieser vierteiligen Breathwork-Reihe mit Kirsten Neulinger widmen wir uns verschiedenen Facetten der Verbindung zu uns selbst. </p>
+                  <p>Alle vier Workshops gehören zu einer gemeinsamen Reihe, sind aber einzeln und unabhängig voneinander buchbar. Du brauchst keine Vorkenntnisse und kannst jederzeit einsteigen.</p>
+                  <p>Die Termine 2027:</p>
+                  <ul><li>30.01. – Was in dir noch brennt</li><li>07.03. – Die Sprache unter der Haut</li><li>23.10. – Was du nicht mehr tragen musst</li><li>07.11. – Wer hält eigentlich dich?</li></ul>
+                  <p>Weitere Informationen zu den einzelnen Themen, zum Ablauf und zu den Kontraindikationen findest du in der jeweiligen Workshop-Beschreibung.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/35f40117-5b0c-4803-b229-92909ab4ce47" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- EVENT CARD -->
+            <div class="feature_card_wrap">
+              <div class="feature_card_image_wrap">
+                <a href="event/andrea-kwiatkowski-zu-gast.html" class="u-display-contents" tabindex="-1" aria-hidden="true"><img src="assets/images/events/andrea-kwiatkowski-zu-gast.webp" alt="Andrea Kwiatkowski zu Gast" loading="lazy"></a>
+              </div>
+              <div class="feature_card_divider"></div>
+              <div data-wf--typography-heading--variant="h4" class="u-heading w-variant-93e8af18-8413-e3ac-0442-72629401a3db">
+                <h4><a href="event/andrea-kwiatkowski-zu-gast.html" class="w-inline-block">Andrea Kwiatkowski zu Gast</a></h4>
+              </div>
+              <div class="feature_card_content">
+                <div class="u-text">
+                  <p class="event_meta"><strong>Thursday 18.02 - Saturday 20.02</strong> · Glockenbach</p>
+                  <p>SAVE THE DATE &nbsp;ANDREA IS BACK!</p>
+                  <p>We are delighted to welcome Andrea Radhika Kwiatkowski back this February for a special weekend of Jivamukti Yoga, satsang and workshops.</p>
+                  <p>THURSDAY 18 FEBRUARY<br>18:30 – Open / Satsang</p>
+                  <p>FRIDAY 19 FEBRUARY<br>11:00 – Open<br>18:30 – Open XL</p>
+                  <p>SATURDAY 20 FEBRUARY<br>14:00 – Special Workshop<br>BRIDGING THE GAP<br>2.5 hours</p>
+                  <p>BRIDGING THE GAP – Props, Alignment, Creativity &amp; Fun</p>
+                  <p>A workshop for students and teachers alike!</p>
+                  <p>Explore two of yoga’s favourite props – the humble block and strap – and discover how they can bring new possibilities to your practice.</p>
+                </div>
+              </div>
+              <div class="feature_card_cta">
+                <div data-wf--button-main--variant="primary" class="button_main_wrap" data-button=" " data-trigger="hover focus">
+                  <div class="clickable_wrap u-cover-absolute">
+                    <a href="https://www.eversports.de/org/activity/987228fb-866b-4f7f-8dd3-135a4a9e6f0a" target="_blank" rel="noopener" aria-label="Book here" class="clickable_link w-inline-block"></a>
+                  </div>
+                  <div class="button_main_element">
+                    <div aria-hidden="true" class="button_main_text u-text-style-main">Book here</div>
                   </div>
                 </div>
               </div>
@@ -646,12 +1141,12 @@ document.addEventListener("DOMContentLoaded", function () {
         <button type="button" class="contact_modal_close" aria-label="Schließen" data-close-contact-modal>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 20 19" fill="none" aria-hidden="true"><path d="M1.51471 1.01465L18.4853 17.9852" stroke="currentColor" stroke-width="2"></path><path d="M1.51471 17.9851L18.4853 1.01454" stroke="currentColor" stroke-width="2"></path></svg>
         </button>
-        <div data-wf--typography-heading--variant="h3" class="u-heading w-richtext u-margin-bottom-4">
+        <div data-wf--typography-heading--variant="h3" class="u-heading w-variant-ad482112-9d0e-852c-0f6e-ba1e5a3aee59 w-richtext u-margin-bottom-4">
           <h2 class="u-text-style-h3">Kontaktiere Uns</h2>
         </div>
         <div class="form_component">
           <div class="form_wrap w-form">
-            <form class="form_element contact_form" method="POST" action="#" novalidate>
+            <form name="events-form" data-name="Events" class="form_element contact_form" method="post" novalidate>
               <fieldset data-wf--form-fieldset--variant="grid-2-column" class="form_fieldset_wrap">
                 <legend data-wf--form-label-text--variant="hidden" class="form_label_text w-variant-46933b79-cf19-81b4-bc00-8af5c19b08b3">Kontaktdaten</legend>
                 <div role="none" class="form_fieldset_list w-variant-14c165fa-7397-02ef-8dc0-6e307b6c980f">
@@ -699,6 +1194,12 @@ document.addEventListener("DOMContentLoaded", function () {
                 </div>
               </div>
             </form>
+            <div class="form_success_wrap" hidden>
+              <p>Vielen Dank! Wir melden uns bald bei Dir.</p>
+            </div>
+            <div class="form_error_wrap" hidden>
+              <p>Hoppla, etwas ist schiefgelaufen. Bitte versuche es noch einmal.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -741,7 +1242,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <div class="events_card_body">
             <h3 class="events_card_title u-text-style-h5">Workshops</h3>
             <ul class="events_card_list" data-jym-events-list="workshops" data-jym-link-class="events_card_link">
-              <li><a href="https://www.eversports.de/org/activity/2503aeae-c468-421a-8f39-8a7bb2ffe6ee" target="_blank" rel="noopener" class="events_card_link">Breathwork Workshop <span class="events_card_link_note">14.11.</span></a></li>
+              <li><a href="https://www.eversports.de/org/activity/35f40117-5b0c-4803-b229-92909ab4ce47" target="_blank" rel="noopener" class="events_card_link">Breathwork Workshop <span class="events_card_link_note">30.01.</span></a></li>
               <li><a href="https://www.eversports.de/org/activity/0ec21b6f-0238-419e-82b8-6d4c382ec022" target="_blank" rel="noopener" class="events_card_link">Harmonium Workshop <span class="events_card_link_note">12.12.</span></a></li>
             </ul>
           </div>
@@ -753,7 +1254,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <div class="events_card_body">
             <h3 class="events_card_title u-text-style-h5">Ausbildung &amp; Retreats</h3>
             <ul class="events_card_list" data-jym-events-list="training" data-jym-link-class="events_card_link">
-              <li><a href="75hr-training.html" class="events_card_link">75HR Teacher Training <span class="events_card_link_note">23.10.–15.11.</span></a></li>
+              <li><a href="75hr-training.html" class="events_card_link">75HR Teacher Training <span class="events_card_link_note">15.–24.10.2027</span></a></li>
               <li data-jym-keep><a href="retreats.html" class="events_card_link">Retreats <span class="events_card_link_note"><svg viewBox="0 0 66 70" fill="none" aria-hidden="true" class="u-svg arrow_icon"><path d="M17 2L50 34.9999L17 68" class="u-path"></path></svg></span></a></li>
             </ul>
           </div>
@@ -770,9 +1271,9 @@ document.addEventListener("DOMContentLoaded", function () {
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="js/scroll.js?v=5dab06fe" defer></script>
-  <script src="js/heroes.js?v=94a34fb2" defer></script>
-  <script src="js/events-live.js?v=ecce567d" defer></script>
-  <script src="js/main.js?v=ca16da3e"></script>
+  <script src="js/heroes.js?v=d926252c" defer></script>
+  <script src="js/events-live.js?v=9c01dd67" defer></script>
+  <script src="js/main.js?v=c6c5b318"></script>
   <script>
   (function() {
     var modal = document.getElementById('contactModal');

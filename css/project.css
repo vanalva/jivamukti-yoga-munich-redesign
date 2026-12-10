@@ -517,6 +517,22 @@ html:has(> body.u-theme-ink-brand)::-webkit-scrollbar-thumb,
     opacity: 1;
 }
 
+/* Checked box: the box colours read --_state---*, which nothing flipped, so the
+   tick (drawn in the background colour) sat invisible on an empty box. Same fix
+   as the live Webflow site (2026-11-24). The input draws no outline, so the
+   label carries the keyboard focus ring. */
+.form_ui_input:checked ~ .form_ui_visual_wrap {
+    --_state---true: 0;
+    --_state---false: 1;
+}
+
+.form_ui_label:has(> .form_ui_input:focus-visible) {
+    outline-width: var(--focus--width);
+    outline-style: solid;
+    outline-color: var(--_theme---text);
+    outline-offset: var(--focus--offset-outer);
+}
+
 @media (max-width: 991px) {
     .feature_cards_grid:not(.is-team-grid) > .feature_card_wrap,
     .feature_cards_grid.is-4-col > .feature_card_wrap {
@@ -3059,6 +3075,10 @@ html.lenis body {
 
 .door_img.is-focus-top {
     object-position: 50% 12%;
+}
+
+.door_img.is-focus-upper {
+    object-position: 50% 30%;
 }
 
 .door_scrim {
